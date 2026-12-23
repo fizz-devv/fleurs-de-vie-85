@@ -37,7 +37,7 @@ export const SITE = {
     { day: "Dimanche", hours: "9h00 – 13h00" },
   ],
   scheduleNote:
-    "Horaires relevés sur Google et PagesJaunes. La fiche Interflora mentionne des créneaux différents le lundi et le mercredi : appelez la boutique pour confirmer avant un déplacement.",
+    "Horaires susceptibles de varier selon la saison et les jours fériés : appelez la boutique pour confirmer avant de vous déplacer.",
   deliveryTowns: [
     "Saint-Hilaire-de-Riez",
     "Notre-Dame-de-Riez",

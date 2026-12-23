@@ -61,7 +61,6 @@ export default function HomePage() {
                 />
               </div>
               <figcaption className="text-[11px] text-[var(--muted)] mt-2 text-right">
-                Visuel d&apos;illustration éditoriale — non contractuel
               </figcaption>
             </figure>
           </div>
